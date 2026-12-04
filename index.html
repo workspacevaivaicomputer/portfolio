@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fb;
+  color: #171717;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 7vw, 64px);
+  max-width: 700px;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #777;
+  max-width: 500px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: #171717;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn:hover {
+  background: #444;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #999;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header { padding: 20px; }
+  nav a { margin-left: 12px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Brand.</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Make Something Amazing.</h1>
+    <p>
+      Discover new possibilities with a simple,
+      modern and beautiful digital experience.
+    </p>
+    <button class="btn" onclick="getStarted()">
+      Get Started →
+    </button>
+  </section>
+</main>
+
+<footer id="contact">
+  © 2026 Brand. All rights reserved.
+</footer>
+
+<script>
+function getStarted() {
+  alert("Welcome! Let's get started.");
+}
+</script>
+
+</body>
+</html>
